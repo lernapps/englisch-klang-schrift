@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: "Ellie ist Engländerin. Für sie klingt „aim“ nicht nach I'm."
         explanation: "Im Englischen gibt es das Wort aim (Ziel). In Lautschrift steht I'm als /aɪm/ und aim als /eɪm/. Eine Lesehilfe mit deutschen Buchstaben zeigt den Klang nur ungefähr."
-        links:
-          - title: Lernlandkarte Englisch · Lautschrift
-            url: https://lernapps.net/apps/map/englisch/c/lautschrift/
       - type: text
         text: "**Das kannst du danach:** Du liest die wichtigsten Zeichen der Lautschrift und findest so heraus, wie ein neues Wort klingt."
   - type: section
@@ -100,9 +97,6 @@ blocks:
           - left: "/ɑː/"
             right: park
         explanation: "Suche den Laut, nicht den Buchstaben: sh und ch sind je ein Laut."
-        links:
-          - title: Lernlandkarte Englisch · Lautschrift
-            url: https://lernapps.net/apps/map/englisch/c/lautschrift/
       - type: single-choice
         id: lautschrift-erster-laut
         text: Welches Zeichen steht für den ersten Laut von chicken?
@@ -117,9 +111,6 @@ blocks:
             correct: false
             info: "In chicken ergeben ch zusammen /tʃ/."
         explanation: Zwei Buchstaben können einen einzigen Laut ergeben.
-        links:
-          - title: Lernlandkarte Englisch · Lautschrift
-            url: https://lernapps.net/apps/map/englisch/c/lautschrift/
       - type: number
         id: lautschrift-zaehlen
         text: "Das Wort fish hat in Lautschrift die Zeichen /fɪʃ/. Wie viele Laute hat es? Schreibe die Zahl mit Ziffern."
@@ -130,9 +121,6 @@ blocks:
             message: Du hast die Buchstaben gezählt. Die Buchstaben sh ergeben nur einen Laut.
         hint: Zähle die Zeichen zwischen den Schrägstrichen.
         explanation: /fɪʃ/ hat drei Zeichen, fish vier Buchstaben.
-        links:
-          - title: Lernlandkarte Englisch · Lautschrift
-            url: https://lernapps.net/apps/map/englisch/c/lautschrift/
       - type: language-task
         id: lautschrift-schreiben
         languages: { source: de, target: en }

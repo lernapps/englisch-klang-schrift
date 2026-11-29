@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Beide Wörter enden auf p. Das Ende ist gleich.
         explanation: Nur der Vokal in der Mitte ist anders. Der kleine Unterschied ändert die Bedeutung.
-        links:
-          - title: Lernlandkarte Englisch · Vokale
-            url: https://lernapps.net/apps/map/englisch/c/vokale/
       - type: text
         text: "**Das kannst du danach:** Du unterscheidest kurze und lange Vokale und die Vokale in cat und cut."
   - type: section
@@ -98,9 +95,6 @@ blocks:
           - left: "/æ/"
             right: man
         explanation: Das Zeichen ː steht bei den langen Vokalen in tea und food.
-        links:
-          - title: Lernlandkarte Englisch · Vokale
-            url: https://lernapps.net/apps/map/englisch/c/vokale/
       - type: single-choice
         id: vokale-lesen
         text: Welches Wort steht in Lautschrift? /siːt/
@@ -115,9 +109,6 @@ blocks:
             correct: false
             info: Set hat ein kurzes e und heißt „setzen“.
         explanation: Das Zeichen iː zeigt den langen Vokal. Das Wort heißt seat.
-        links:
-          - title: Lernlandkarte Englisch · Vokale
-            url: https://lernapps.net/apps/map/englisch/c/vokale/
       - type: language-task
         id: vokale-schreiben
         languages: { source: de, target: en }

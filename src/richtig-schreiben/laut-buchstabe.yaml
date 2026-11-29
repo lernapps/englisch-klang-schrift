@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: "Das ist ein Doppellaut wie in night. Er klingt wie „ai“."
         explanation: Das lange i schreibt die Lautschrift /iː/.
-        links:
-          - title: Lernlandkarte Englisch · Vokale
-            url: https://lernapps.net/apps/map/englisch/c/vokale/
       - type: text
         text: "**Das kannst du danach:** Du liest Buchstabenverbindungen wie ee, ea und igh und weißt, welches von zwei gleich klingenden Wörtern in einen Satz gehört."
   - type: section
@@ -88,9 +85,6 @@ blocks:
             correct: false
             info: Die Prüfung prüft jedes Wort, aber immer einzeln.
         explanation: Eine Rechtschreibprüfung prüft, ob ein Wort existiert, nicht ob es in den Satz passt.
-        links:
-          - title: Lernlandkarte Englisch · Laut und Buchstabe
-            url: https://lernapps.net/apps/map/englisch/c/laut-buchstabe/
       - type: single-choice
         id: laut-buchstabe-belegen
         text: Welche Zeile im Chat zeigt, dass zwei verschiedene Schreibungen gleich klingen können?
@@ -105,9 +99,6 @@ blocks:
             correct: false
             info: Das ist Sophies Plan. Von Lauten steht hier nichts.
         explanation: In dieser Zeile sagt Ellie, dass ein Laut zwei Schreibungen haben kann.
-        links:
-          - title: Lernlandkarte Englisch · Laut und Buchstabe
-            url: https://lernapps.net/apps/map/englisch/c/laut-buchstabe/
   - type: section
     id: neu
     title: Vom Laut zur Schrift
@@ -145,9 +136,6 @@ blocks:
           - left: high
             right: "/haɪ/"
         explanation: ee und ea ergeben /iː/, igh ergibt /aɪ/. Im Wort high steht das gh am Ende.
-        links:
-          - title: Lernlandkarte Englisch · Laut und Buchstabe
-            url: https://lernapps.net/apps/map/englisch/c/laut-buchstabe/
       - type: single-choice
         id: laut-buchstabe-satz
         text: "Welches Wort passt? I read a book every ___."
@@ -162,9 +150,6 @@ blocks:
             correct: false
             info: Wake heißt „aufwachen“ und klingt anders.
         explanation: Week und weak klingen gleich. Der Satz sagt, dass „Woche“ gemeint ist.
-        links:
-          - title: Lernlandkarte Englisch · Laut und Buchstabe
-            url: https://lernapps.net/apps/map/englisch/c/laut-buchstabe/
       - type: language-task
         id: laut-buchstabe-schreiben
         languages: { source: de, target: en }

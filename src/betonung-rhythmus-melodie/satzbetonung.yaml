@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: Dann klingt der Satz wie bei einem Roboter.
         explanation: Im Englischen ist es genauso.
-        links:
-          - title: Lernlandkarte Englisch · Satzbetonung
-            url: https://lernapps.net/apps/map/englisch/c/satzbetonung/
       - type: text
         text: "**Das kannst du danach:** Du erkennst, welche Wörter im englischen Satz betont werden, und sprichst Sätze mit dem passenden Rhythmus."
   - type: section
@@ -73,9 +70,6 @@ blocks:
             correct: false
             info: Sie klopft nur.
         explanation: Sophie klopft bei den betonten Wörtern.
-        links:
-          - title: Lernlandkarte Englisch · Satzbetonung
-            url: https://lernapps.net/apps/map/englisch/c/satzbetonung/
       - type: single-choice
         id: satzbetonung-belegen
         text: Welche Zeile sagt, was Mr Hill über Sophies Sätze meint?
@@ -90,9 +84,6 @@ blocks:
             correct: false
             info: Das beschreibt das Frühstück.
         explanation: Mr Hill lobt den Rhythmus.
-        links:
-          - title: Lernlandkarte Englisch · Satzbetonung
-            url: https://lernapps.net/apps/map/englisch/c/satzbetonung/
   - type: section
     id: neu
     title: Betonte und leise Wörter
@@ -143,9 +134,6 @@ blocks:
             correct: false
             info: A ist ein kleines Wort und schwach.
         explanation: The und a sind schwach.
-        links:
-          - title: Lernlandkarte Englisch · Satzbetonung
-            url: https://lernapps.net/apps/map/englisch/c/satzbetonung/
       - type: number
         id: satzbetonung-zaehlen
         text: "Wie viele betonte Wörter hat der Satz „Amir drinks the hot tea.“? Schreibe die Zahl mit Ziffern."
@@ -156,9 +144,6 @@ blocks:
             message: Das Wort the ist ein kleines Wort. Es ist schwach.
         hint: Suche Nomen, Verben und Adjektive.
         explanation: Amir, drinks, hot und tea sind betont.
-        links:
-          - title: Lernlandkarte Englisch · Satzbetonung
-            url: https://lernapps.net/apps/map/englisch/c/satzbetonung/
       - type: single-choice
         id: satzbetonung-rhythmus
         text: "Der Satz „Dogs eat bones.“ hat drei betonte Wörter. Der Satz „The dogs are eating the bones.“ hat auch drei. Wie lange dauern beide ungefähr?"
@@ -173,9 +158,6 @@ blocks:
             correct: false
             info: Beide haben gleich viele betonte Wörter.
         explanation: Es zählen die betonten Wörter, nicht alle Wörter.
-        links:
-          - title: Lernlandkarte Englisch · Satzbetonung
-            url: https://lernapps.net/apps/map/englisch/c/satzbetonung/
       - type: single-choice
         id: satzbetonung-frage
         text: "Peter fragt: „Where is my bag?“ Welche Wörter sind betont?"
@@ -190,9 +172,6 @@ blocks:
             correct: false
             info: Dann klingt der Satz wie ein Roboter.
         explanation: Fragewort und Nomen sind betont.
-        links:
-          - title: Lernlandkarte Englisch · Satzbetonung
-            url: https://lernapps.net/apps/map/englisch/c/satzbetonung/
   - type: section
     id: anwenden
     title: Sprich im Rhythmus

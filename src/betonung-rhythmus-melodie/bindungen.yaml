@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: "Kleine Wörter werden leiser."
         explanation: Im Englischen verschmelzen Wörter besonders oft.
-        links:
-          - title: Lernlandkarte Englisch · Bindungen
-            url: https://lernapps.net/apps/map/englisch/c/bindungen/
       - type: text
         text: "**Das kannst du danach:** Du erkennst, wo im Satz ein Laut zum nächsten Wort rutscht, und sprichst die Wörter verbunden."
   - type: section
@@ -79,9 +76,6 @@ blocks:
             correct: false
             info: Sie liest sie, nur abgehackt.
         explanation: Sophie trennt die Wörter.
-        links:
-          - title: Lernlandkarte Englisch · Bindungen
-            url: https://lernapps.net/apps/map/englisch/c/bindungen/
       - type: single-choice
         id: bindungen-belegen
         text: Welche Zeile erklärt, was bei einer Bindung geschieht?
@@ -96,9 +90,6 @@ blocks:
             correct: false
             info: Das ist ein Lob. Eine Erklärung steht dort nicht.
         explanation: Hier rutscht der n-Laut weiter.
-        links:
-          - title: Lernlandkarte Englisch · Bindungen
-            url: https://lernapps.net/apps/map/englisch/c/bindungen/
   - type: section
     id: neu
     title: Der rote Bogen
@@ -149,9 +140,6 @@ blocks:
             correct: false
             info: Das nächste Wort beginnt mit dem Konsonanten h.
         explanation: Gebunden wird nur Konsonant plus Vokal.
-        links:
-          - title: Lernlandkarte Englisch · Bindungen
-            url: https://lernapps.net/apps/map/englisch/c/bindungen/
       - type: single-choice
         id: bindungen-hoeren
         text: Wie sprichst du get up?
@@ -166,9 +154,6 @@ blocks:
             correct: false
             info: Das t rutscht zum nächsten Wort.
         explanation: Bei get up rutscht das t zu up.
-        links:
-          - title: Lernlandkarte Englisch · Bindungen
-            url: https://lernapps.net/apps/map/englisch/c/bindungen/
       - type: single-choice
         id: bindungen-linking-r
         text: In welchem Satz hört man am Ende von her ein r?
@@ -183,9 +168,6 @@ blocks:
             correct: false
             info: Nach her kommt ein Konsonant. Das r bleibt stumm.
         explanation: Das linking r hört man nur vor einem Vokal.
-        links:
-          - title: Lernlandkarte Englisch · Bindungen
-            url: https://lernapps.net/apps/map/englisch/c/bindungen/
       - type: number
         id: bindungen-zaehlen
         text: "Wie viele Bindungen von Konsonant zu Vokal gibt es im Satz „I want to eat an egg.“? Schreibe die Zahl mit Ziffern."
@@ -196,9 +178,6 @@ blocks:
             message: "Das Wort to endet auf einen Vokal. Das zählt nicht."
         hint: Suche Konsonant plus Vokal.
         explanation: Die Bindungen sind eat an und an egg.
-        links:
-          - title: Lernlandkarte Englisch · Bindungen
-            url: https://lernapps.net/apps/map/englisch/c/bindungen/
   - type: section
     id: anwenden
     title: Sprich verbunden

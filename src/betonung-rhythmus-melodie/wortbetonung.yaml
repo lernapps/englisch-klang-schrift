@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: Das Wort ist kürzer. Du kannst jede Silbe beim Sprechen mitklopfen.
         explanation: banana hat drei Silben. Bei jeder klopfst du einmal.
-        links:
-          - title: Lernlandkarte Englisch · Wortbetonung
-            url: https://lernapps.net/apps/map/englisch/c/wortbetonung/
       - type: text
         text: "**Das kannst du danach:** Du erkennst, welche Silbe im englischen Wort betont ist, und liest das Zeichen ˈ in der Lautschrift."
   - type: section
@@ -77,9 +74,6 @@ blocks:
             correct: false
             info: Von der Party ist die Rede, aber sie bereitet kein Fest vor.
         explanation: Sophie bringt ein Geschenk mit und singt ein Lied für Ellie.
-        links:
-          - title: Lernlandkarte Englisch · Wortbetonung
-            url: https://lernapps.net/apps/map/englisch/c/wortbetonung/
       - type: single-choice
         id: wortbetonung-belegen
         text: Welche Zeile zeigt, dass die Betonung etwas verändert?
@@ -94,9 +88,6 @@ blocks:
             correct: false
             info: Amir fragt hier nach der Schachtel, nicht nach der Betonung.
         explanation: In Sophies Zeile steht, dass sich die Betonung ändert, das Wort aber gleich bleibt.
-        links:
-          - title: Lernlandkarte Englisch · Wortbetonung
-            url: https://lernapps.net/apps/map/englisch/c/wortbetonung/
   - type: section
     id: neu
     title: Großer Punkt, kleiner Punkt
@@ -142,9 +133,6 @@ blocks:
             correct: false
             info: Im Englischen ist in jedem Wort eine Silbe stärker.
         explanation: Beim Nomen insult ist die erste Silbe betont, wie in ˈɪnsʌlt.
-        links:
-          - title: Lernlandkarte Englisch · Wortbetonung
-            url: https://lernapps.net/apps/map/englisch/c/wortbetonung/
       - type: matching
         id: wortbetonung-zuordnen
         text: Welche Lautschrift gehört zu welchem Wort? Achte auf das Zeichen ˈ.
@@ -158,9 +146,6 @@ blocks:
           - left: to increase (Verb, steigen)
             right: "/ɪnˈkriːs/"
         explanation: Beim Nomen steht ˈ vor der ersten Silbe, beim Verb vor der zweiten.
-        links:
-          - title: Lernlandkarte Englisch · Wortbetonung
-            url: https://lernapps.net/apps/map/englisch/c/wortbetonung/
       - type: multiple-choice
         id: wortbetonung-verb
         text: Bei welchen Sätzen ist die zweite Silbe von increase betont?
@@ -178,9 +163,6 @@ blocks:
             correct: false
             info: Nach the steht das Nomen. Die erste Silbe ist betont.
         explanation: Das Verb betont die zweite Silbe, das Nomen die erste.
-        links:
-          - title: Lernlandkarte Englisch · Wortbetonung
-            url: https://lernapps.net/apps/map/englisch/c/wortbetonung/
       - type: number
         id: wortbetonung-zaehlen
         text: "Wie viele Silben hat das Wort yesterday? Schreibe die Zahl mit Ziffern."
@@ -191,9 +173,6 @@ blocks:
             message: "Zähle beim Sprechen mit: yes-ter-day. Das sind drei Takte."
         hint: Klopfe bei jedem Takt einmal auf den Tisch.
         explanation: yes-ter-day hat drei Silben. Die erste ist betont.
-        links:
-          - title: Lernlandkarte Englisch · Wortbetonung
-            url: https://lernapps.net/apps/map/englisch/c/wortbetonung/
   - type: section
     id: anwenden
     title: Sprich nach

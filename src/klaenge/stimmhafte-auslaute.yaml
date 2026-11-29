@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Es ist umgekehrt. Das d in bed summt, das t in bet nicht.
         explanation: Das d summt, das t nicht. Ob ein Laut summt, entscheidet über die Bedeutung.
-        links:
-          - title: Lernlandkarte Englisch · Stimmhafte Auslaute
-            url: https://lernapps.net/apps/map/englisch/c/stimmhafte-auslaute/
       - type: text
         text: "**Das kannst du danach:** Du hörst und übst, ob ein Wortende summt oder nicht."
   - type: section
@@ -100,9 +97,6 @@ blocks:
             correct: false
             info: Das t am Ende summt nicht.
         explanation: Die Laute /d/ und /b/ summen, die Laute /p/ und /t/ nicht.
-        links:
-          - title: Lernlandkarte Englisch · Stimmhafte Auslaute
-            url: https://lernapps.net/apps/map/englisch/c/stimmhafte-auslaute/
       - type: single-choice
         id: auslaute-lesen
         text: Welches Wort steht in Lautschrift? /hæt/
@@ -117,9 +111,6 @@ blocks:
             correct: false
             info: Hate hat einen anderen Vokal und heißt „hassen“. Hier steht /æ/.
         explanation: Das letzte Zeichen entscheidet. Das /t/ summt nicht.
-        links:
-          - title: Lernlandkarte Englisch · Stimmhafte Auslaute
-            url: https://lernapps.net/apps/map/englisch/c/stimmhafte-auslaute/
       - type: language-task
         id: auslaute-schreiben
         languages: { source: de, target: en }

@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Planning hat die Endung -ing. Hier passt -ed.
         explanation: Bei plan wird das n doppelt.
-        links:
-          - title: Lernlandkarte Englisch · Schreibung vor Endungen
-            url: https://lernapps.net/apps/map/englisch/c/rechtschreibung-endungen/
       - type: text
         text: "**Das kannst du danach:** Du weißt, was vor -s, -ed und -ing mit dem Wort passiert, und schreibst es richtig."
   - type: section
@@ -73,9 +70,6 @@ blocks:
             correct: false
             info: Hopped hat die Endung -ed. Nach is passt -ing.
         explanation: Hopping hat ein doppeltes p.
-        links:
-          - title: Lernlandkarte Englisch · Schreibung vor Endungen
-            url: https://lernapps.net/apps/map/englisch/c/rechtschreibung-endungen/
       - type: matching
         id: rechtschreibung-zuordnen
         text: Welcher Handgriff gehört zu welchem Wort?
@@ -89,9 +83,6 @@ blocks:
           - left: stay – stays
             right: y bleibt
         explanation: Nach einem Vokal bleibt das y.
-        links:
-          - title: Lernlandkarte Englisch · Schreibung vor Endungen
-            url: https://lernapps.net/apps/map/englisch/c/rechtschreibung-endungen/
       - type: language-task
         id: rechtschreibung-ing
         languages: { source: de, target: en }
