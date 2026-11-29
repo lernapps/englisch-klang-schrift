@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: Am Ende von „Hase“ steht ein e, das man als dumpfen Laut spricht.
         explanation: Am Ende von „Hase“ hört man ein Schwa. Im Englischen ist dieser Laut sehr häufig.
-        links:
-          - title: Lernlandkarte Englisch · Schwache Formen
-            url: https://lernapps.net/apps/map/englisch/c/schwache-formen/
       - type: text
         text: "**Das kannst du danach:** Du erkennst, welche Wörter im Satz schwach klingen, und sprichst sie mit dem Schwa."
   - type: section
@@ -79,9 +76,6 @@ blocks:
             correct: false
             info: Das Gegenteil stimmt, sie sind leise.
         explanation: Ellie sagt, dass kleine Wörter kurz und leise klingen.
-        links:
-          - title: Lernlandkarte Englisch · Schwache Formen
-            url: https://lernapps.net/apps/map/englisch/c/schwache-formen/
       - type: single-choice
         id: schwache-formen-belegen
         text: Welche Zeile sagt, wann ein kleines Wort stark klingt?
@@ -96,9 +90,6 @@ blocks:
             correct: false
             info: Ellie lacht hier über Sophies Aussprache.
         explanation: Mrs Parker sagt, dass kleine Wörter am Satzende wieder stark klingen können.
-        links:
-          - title: Lernlandkarte Englisch · Schwache Formen
-            url: https://lernapps.net/apps/map/englisch/c/schwache-formen/
   - type: section
     id: neu
     title: Stark und schwach
@@ -147,9 +138,6 @@ blocks:
             correct: false
             info: Man hört es, aber nur ganz kurz.
         explanation: Im Satz klingt to schwach als /tə/.
-        links:
-          - title: Lernlandkarte Englisch · Schwache Formen
-            url: https://lernapps.net/apps/map/englisch/c/schwache-formen/
       - type: multiple-choice
         id: schwache-formen-stark
         text: Bei welchen Wörtern hört man die starke Form?
@@ -167,9 +155,6 @@ blocks:
             correct: false
             info: Mitten im Satz ist of unbetont und klingt schwach, /əv/.
         explanation: Am Satzende klingen kleine Wörter stark, mitten im Satz schwach.
-        links:
-          - title: Lernlandkarte Englisch · Schwache Formen
-            url: https://lernapps.net/apps/map/englisch/c/schwache-formen/
       - type: matching
         id: schwache-formen-zuordnen
         text: Welche schwache Form gehört zu welchem Wort? Alle vier Wörter sind im Satz unbetont.
@@ -183,9 +168,6 @@ blocks:
           - left: them
             right: "/ðəm/"
         explanation: In allen vier Wörtern wird der Vokal zu einem Schwa.
-        links:
-          - title: Lernlandkarte Englisch · Schwache Formen
-            url: https://lernapps.net/apps/map/englisch/c/schwache-formen/
       - type: language-task
         id: schwache-formen-hoeren
         languages: { source: de, target: en }

@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: So klingt fank. Das ist ein f und kein th.
         explanation: Beim th liegt die Zunge zwischen den Zähnen. Es klingt weder wie s noch wie f.
-        links:
-          - title: Lernlandkarte Englisch · Konsonanten th, w, v, r
-            url: https://lernapps.net/apps/map/englisch/c/konsonanten-th-w/
       - type: text
         text: "**Das kannst du danach:** Du kannst th, w, v und r üben und von ähnlichen Lauten unterscheiden."
   - type: section
@@ -97,9 +94,6 @@ blocks:
           - left: "/r/"
             right: rain
         explanation: Das th in three klingt hauchig, das th in mother weicher.
-        links:
-          - title: Lernlandkarte Englisch · Konsonanten th, w, v, r
-            url: https://lernapps.net/apps/map/englisch/c/konsonanten-th-w/
       - type: single-choice
         id: konsonanten-lesen
         text: Welches Wort steht in Lautschrift? /θɪn/
@@ -114,9 +108,6 @@ blocks:
             correct: false
             info: Thing endet auf /ŋ/. Hier steht am Ende /n/.
         explanation: Das Zeichen θ steht für th. Das Wort heißt thin.
-        links:
-          - title: Lernlandkarte Englisch · Konsonanten th, w, v, r
-            url: https://lernapps.net/apps/map/englisch/c/konsonanten-th-w/
       - type: single-choice
         id: konsonanten-w-v
         text: Welches Zeichen steht für den ersten Laut von village?
@@ -131,9 +122,6 @@ blocks:
             correct: false
             info: Das v in Vater klingt wie f. Im Englischen ist v ein eigener, weicher Laut.
         explanation: Das englische v ist weich und ein eigener Laut.
-        links:
-          - title: Lernlandkarte Englisch · Konsonanten th, w, v, r
-            url: https://lernapps.net/apps/map/englisch/c/konsonanten-th-w/
       - type: language-task
         id: konsonanten-schreiben
         languages: { source: de, target: en }

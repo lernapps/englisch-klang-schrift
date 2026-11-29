@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Bei einer Frage verändert sich die Stimme am Ende. Sie bleibt nicht gleich.
         explanation: Wer mit Ja oder Nein antworten soll, spricht die Frage mit steigender Stimme.
-        links:
-          - title: Lernlandkarte Englisch · Satzmelodie
-            url: https://lernapps.net/apps/map/englisch/c/intonation-fragen/
       - type: text
         text: "**Das kannst du danach:** Du kannst Aussagen, Fragen und Aufforderungen mit der passenden Melodie üben."
   - type: section
@@ -86,9 +83,6 @@ blocks:
           - left: Does Ellie like tea?
             right: Frage mit Ja oder Nein
         explanation: Die Satzart entscheidet über die Melodie.
-        links:
-          - title: Lernlandkarte Englisch · Satzmelodie
-            url: https://lernapps.net/apps/map/englisch/c/intonation-fragen/
       - type: single-choice
         id: intonation-waehlen
         text: Was macht die Stimme am Ende von „Do you live in Millbrook?“
@@ -103,9 +97,6 @@ blocks:
             correct: false
             info: Die Stimme bewegt sich. Hier steigt sie.
         explanation: Ja-Nein-Fragen steigen am Ende.
-        links:
-          - title: Lernlandkarte Englisch · Satzmelodie
-            url: https://lernapps.net/apps/map/englisch/c/intonation-fragen/
       - type: single-choice
         id: intonation-fragewort
         text: Was macht die Stimme am Ende von „Where do you live?“
@@ -120,17 +111,11 @@ blocks:
             correct: false
             info: Die Stimme bewegt sich. Hier fällt sie.
         explanation: Bei what, where und who fällt die Stimme meist.
-        links:
-          - title: Lernlandkarte Englisch · Satzmelodie
-            url: https://lernapps.net/apps/map/englisch/c/intonation-fragen/
       - type: true-false
         id: intonation-jede-frage
         text: Bei „What is your name?“ steigt die Stimme am Ende.
         answer: false
         explanation: Das gilt meist nur für Ja-Nein-Fragen. Bei what fällt die Stimme.
-        links:
-          - title: Lernlandkarte Englisch · Satzmelodie
-            url: https://lernapps.net/apps/map/englisch/c/intonation-fragen/
       - type: language-task
         id: intonation-hoeren
         languages: { source: de, target: en }

@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: "Das 's kann Besitz zeigen (Peters Tasche), aber hier steht es für is."
         explanation: Aus that is wird that's. Das 's steht für is.
-        links:
-          - title: Lernlandkarte Englisch · Kurzformen
-            url: https://lernapps.net/apps/map/englisch/c/kurzformen/
       - type: text
         text: "**Das kannst du danach:** Du verstehst Kurzformen und schreibst sie mit Apostroph."
   - type: section
@@ -82,9 +79,6 @@ blocks:
           - left: are not
             right: "aren't"
         explanation: Der Apostroph steht jeweils dort, wo ein Buchstabe fehlt.
-        links:
-          - title: Lernlandkarte Englisch · Kurzformen
-            url: https://lernapps.net/apps/map/englisch/c/kurzformen/
       - type: single-choice
         id: kurzformen-satz
         text: "Welches Wort passt? The dog loves ___ ball."
@@ -99,9 +93,6 @@ blocks:
             correct: false
             info: "Hier gehört der Ball zum Hund. Dafür braucht der Satz its."
         explanation: Its zeigt, wem etwas gehört. It's heißt it is.
-        links:
-          - title: Lernlandkarte Englisch · Kurzformen
-            url: https://lernapps.net/apps/map/englisch/c/kurzformen/
       - type: language-task
         id: kurzformen-schreiben
         languages: { source: de, target: en }

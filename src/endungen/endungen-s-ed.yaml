@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Nach dem k klingt die Endung wie t. Ein d summt, und nach k summt es nicht.
         explanation: Man schreibt -ed, aber man spricht nach k ein t. Der letzte Laut des Wortes entscheidet.
-        links:
-          - title: Lernlandkarte Englisch · Aussprache von -s und -ed
-            url: https://lernapps.net/apps/map/englisch/c/endungen-s-ed/
       - type: text
         text: "**Das kannst du danach:** Du weißt, wie -s und -ed klingen, und kannst sie üben."
   - type: section
@@ -96,9 +93,6 @@ blocks:
             correct: false
             info: /ɪz/ kommt nur nach Zischlauten. Nach n kommt keine eigene Silbe.
         explanation: Das n summt, darum klingt -s wie /z/.
-        links:
-          - title: Lernlandkarte Englisch · Aussprache von -s und -ed
-            url: https://lernapps.net/apps/map/englisch/c/endungen-s-ed/
       - type: multiple-choice
         id: endungen-ed-eigene-silbe
         text: Bei welchen Wörtern kommt mit -ed eine eigene Silbe dazu?
@@ -116,9 +110,6 @@ blocks:
             correct: false
             info: Nach n klingt -ed wie /d/. Es gibt keine eigene Silbe.
         explanation: Nur nach t und d wird -ed als eigene Silbe /ɪd/ gesprochen.
-        links:
-          - title: Lernlandkarte Englisch · Aussprache von -s und -ed
-            url: https://lernapps.net/apps/map/englisch/c/endungen-s-ed/
       - type: matching
         id: endungen-zuordnen
         text: Welche Endung klingt in welchem Wort?
@@ -132,9 +123,6 @@ blocks:
           - left: visited
             right: "/ɪd/"
         explanation: Looks endet auf k, das nicht summt. Beds endet auf d, das summt. Box endet auf einen Zischlaut, und visit endet auf t.
-        links:
-          - title: Lernlandkarte Englisch · Aussprache von -s und -ed
-            url: https://lernapps.net/apps/map/englisch/c/endungen-s-ed/
       - type: language-task
         id: endungen-hoeren
         languages: { source: de, target: en }

@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: "Er sagt, welches Mädchen kam."
         explanation: Ein nicht notwendiger Relativsatz steht zwischen Kommas.
-        links:
-          - title: Lernlandkarte Englisch · Kommasetzung
-            url: https://lernapps.net/apps/map/englisch/c/kommasetzung/
       - type: text
         text: "**Das kannst du danach:** Du setzt Kommas im Englischen nach den Regeln und erkennst, wann kein Komma steht."
   - type: section
@@ -76,9 +73,6 @@ blocks:
             correct: false
             info: Mr Hill unterrichtet Englisch.
         explanation: Peter, Mrs Parkers Sohn, zeigt Sophie den Weg.
-        links:
-          - title: Lernlandkarte Englisch · Kommasetzung
-            url: https://lernapps.net/apps/map/englisch/c/kommasetzung/
       - type: single-choice
         id: komma-belegen
         text: Welche Zeile zeigt ein Komma nach einer Einleitung am Satzanfang?
@@ -93,9 +87,6 @@ blocks:
             correct: false
             info: Hier steht gar kein Komma.
         explanation: Nur der Satz mit Last Friday beginnt mit einer Einleitung und einem Komma.
-        links:
-          - title: Lernlandkarte Englisch · Kommasetzung
-            url: https://lernapps.net/apps/map/englisch/c/kommasetzung/
   - type: section
     id: neu
     title: Ein Komma ist eine Pause
@@ -157,9 +148,6 @@ blocks:
             correct: false
             info: Ein einzelnes Komma trennt Subjekt und Verb.
         explanation: Ein notwendiger Relativsatz steht ohne Kommas.
-        links:
-          - title: Lernlandkarte Englisch · Kommasetzung
-            url: https://lernapps.net/apps/map/englisch/c/kommasetzung/
       - type: language-task
         id: komma-hoeren
         languages: { source: de, target: en }

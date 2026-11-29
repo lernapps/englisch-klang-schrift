@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: Die Stimme bewegt sich am Ende.
         explanation: Bei einer Frage mit Ja oder Nein steigt die Stimme am Ende.
-        links:
-          - title: Lernlandkarte Englisch · Satzmelodie bei question tags
-            url: https://lernapps.net/apps/map/englisch/c/intonation-question-tags/
       - type: text
         text: "**Das kannst du danach:** Du erkennst am Pfeil, ob jemand mit einem question tag wirklich fragt oder Zustimmung erwartet, und zeigst es selbst."
   - type: section
@@ -77,9 +74,6 @@ blocks:
             correct: false
             info: Das ist keine Frage.
         explanation: Beim Testtag fragt Sophie wirklich.
-        links:
-          - title: Lernlandkarte Englisch · Satzmelodie bei question tags
-            url: https://lernapps.net/apps/map/englisch/c/intonation-question-tags/
       - type: single-choice
         id: tag-belegen
         text: Welche Zeile erklärt, was die Stimme am question tag macht?
@@ -94,9 +88,6 @@ blocks:
             correct: false
             info: Das ist Sophies Antwort auf Ellies Spott.
         explanation: Ellie nennt beide Fälle.
-        links:
-          - title: Lernlandkarte Englisch · Satzmelodie bei question tags
-            url: https://lernapps.net/apps/map/englisch/c/intonation-question-tags/
   - type: section
     id: neu
     title: Der Pfeil am question tag
@@ -144,9 +135,6 @@ blocks:
             correct: false
             info: Die Stimme bewegt sich am Ende.
         explanation: Wer wirklich fragt, lässt die Stimme steigen.
-        links:
-          - title: Lernlandkarte Englisch · Satzmelodie bei question tags
-            url: https://lernapps.net/apps/map/englisch/c/intonation-question-tags/
       - type: number
         id: tag-zustimmung
         text: "Ellie, Amir und Peter sehen ein Fußballspiel. Ellie sagt: „Great match, isn't it?“ Alle jubeln. Amir hat nicht hingesehen und fragt: „He scored, didn't he?“ Peter liest die Anzeigetafel und sagt: „We're winning, aren't we?“ Bei wie vielen Sätzen fällt die Stimme am question tag? Schreibe die Zahl mit Ziffern."
@@ -159,9 +147,6 @@ blocks:
             message: Amir weiß es nicht. Er fragt wirklich, die Stimme steigt.
         hint: Weiß die Person es schon?
         explanation: Bei Ellie und Peter fällt die Stimme, bei Amir steigt sie.
-        links:
-          - title: Lernlandkarte Englisch · Satzmelodie bei question tags
-            url: https://lernapps.net/apps/map/englisch/c/intonation-question-tags/
       - type: multiple-choice
         id: tag-erkennen
         text: In welchen Situationen fällt die Stimme am question tag?
@@ -179,9 +164,6 @@ blocks:
             correct: false
             info: Er fragt wirklich.
         explanation: Wer es schon weiß, erwartet Zustimmung.
-        links:
-          - title: Lernlandkarte Englisch · Satzmelodie bei question tags
-            url: https://lernapps.net/apps/map/englisch/c/intonation-question-tags/
       - type: language-task
         id: tag-schreiben
         languages: { source: de, target: en }
